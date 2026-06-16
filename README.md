@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/version-1.0.0-black" alt="Version">
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="License">
   <img src="https://img.shields.io/badge/AI_Tools-Midjourney%20|%20DALL·E%20|%20SD-green" alt="Compatible">
-  <img src="https://img.shields.io/badge/language-EN%20|%20中文-orange" alt="Language">
+  <a href="README_ZH.md"><img src="https://img.shields.io/badge/language-EN%20|%20中文-orange" alt="Language"></a>
 </p>
 
 ---

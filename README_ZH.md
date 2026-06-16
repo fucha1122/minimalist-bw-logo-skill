@@ -1,5 +1,7 @@
 # 🖤 极简黑白 Logo 方案探索 Skill
 
+> **[English](README.md)** | **[中文文档](README_ZH.md)**
+
 <p align="center">
   <strong>AI 提示词技能：生成极简黑白 Logo 方案探索板</strong>
 </p>
